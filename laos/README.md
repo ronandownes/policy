@@ -6,6 +6,8 @@
 
 ## Learning and teaching
 
+The Well Connected Maths study guide lets you practise recalling the four teaching domains. Each domain below also links to the original Inspectorate page. [Well Connected LAOS study guide](https://ronandownes.github.io/laos/)
+
 | Domain | Four standards in brief | A Maths example and evidence |
 | --- | --- | --- |
 | [Learner outcomes, p. 26](https://oide.ie/wp-content/uploads/2023/10/Looking-at-Our-School-2022-A-Quality-Framework-for-Post-Primary-Schools.pdf#page=26) | Motivation and confidence • self-knowledge and relationships • curriculum knowledge and skills • attainment of intended outcomes. | After a fractions lesson, ask pupils to compare 5/8 and 7/12 individually and justify their answer. A pupil who gives equivalent fractions or places them accurately on a number line can show exactly what they have learned. |

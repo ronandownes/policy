@@ -25,6 +25,8 @@ The Unifying strand runs through Number, Geometry and Trigonometry, Algebra and 
 
 [NCCA examples of student work](https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/examples-of-student-work/) · [Oide professional learning for Maths](https://oide.ie/post-primary/home/mathematics/) · [Maths interview question](../topics/curriculum.md#jc-maths)
 
+For worked lessons and activities, the Well Connected book starts with Junior Cycle number and moves from guided examples towards independent questions. The outcomes collection is another route into planning a sequence. [First Steps in Maths](https://ronandownes.github.io/jcmaths/) · [Well Connected Junior Cycle Maths outcomes](https://github.com/ronandownes/lojcmaths)
+
 ## Assessment and reporting
 
 | Decision | What to use |
