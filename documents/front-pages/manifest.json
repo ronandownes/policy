@@ -216,13 +216,30 @@
       "page": 1,
       "kind": "pdf-page",
       "title": "Guidance in Post-Primary Schools — Circular 0072/2026"
+    },
+    "https://irishmathsoc.org/business/IMS_report_on_draft_curriculum_nov26.pdf": {
+      "path": "documents/front-pages/0b8835ecc267011b8b5b.webp",
+      "source": "https://irishmathsoc.org/business/IMS_report_on_draft_curriculum_nov26.pdf",
+      "page": 1,
+      "kind": "pdf-page",
+      "title": "Irish Mathematical Society response"
+    },
+    "https://ncca.ie/media/05xlm1yy/draft-specification-for-lc-mathematics-fl-for-consultation.pdf": {
+      "path": "documents/front-pages/4a3696865cfe18384a54.webp",
+      "source": "https://ncca.ie/media/05xlm1yy/draft-specification-for-lc-mathematics-fl-for-consultation.pdf",
+      "page": 1,
+      "kind": "pdf-page",
+      "title": "LC Mathematics — proposed Foundation"
+    },
+    "https://ncca.ie/media/g0xpl3hl/draft-specification-for-lc-mathematics-hl_ol-for-consultation.pdf": {
+      "path": "documents/front-pages/4022a84f97602ed39f72.webp",
+      "source": "https://ncca.ie/media/g0xpl3hl/draft-specification-for-lc-mathematics-hl_ol-for-consultation.pdf",
+      "page": 1,
+      "kind": "pdf-page",
+      "title": "LC Mathematics — proposed HL/OL"
     }
   },
   "unavailable": [
-    "Irish Mathematical Society response: SSLError: HTTPSConnectionPool(host='irishmathsoc.org', port=443): Max retries exceeded with url: /business/IMS_report_on_draft_curriculum_nov26.pdf (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'irishmathsoc.org'. (_ssl.c:1011)\")))",
-    "Key competencies in Senior Cycle: HTTPError: 403 Client Error: Forbidden for url: https://ncca.ie/media/2rjppeao/booklet-keyc-in-senior-cycle-en.pdf",
-    "LC Mathematics — proposed Foundation: HTTPError: 403 Client Error: Forbidden for url: https://ncca.ie/media/05xlm1yy/draft-specification-for-lc-mathematics-fl-for-consultation.pdf",
-    "LC Mathematics — proposed HL/OL: HTTPError: 403 Client Error: Forbidden for url: https://ncca.ie/media/g0xpl3hl/draft-specification-for-lc-mathematics-hl_ol-for-consultation.pdf",
     "Technical curriculum spec: HTTPError: 403 Client Error: Forbidden for url: https://ncca.ie/media/6540/technical_form_curriculum_specifications_for_subjects_and_modules_in_a_redeveloped_senior_cycle.pdf",
     "GL Assessment · scoring and interpretation guide: HTTPError: 403 Client Error: Forbidden for url: https://support.gl-assessment.co.uk/media/2793/cat4-uk-admin-guide.pdf",
     "Guidelines on the Role of Trustees/Patrons in Community Schools: ValueError: Unapproved source or redirect",
