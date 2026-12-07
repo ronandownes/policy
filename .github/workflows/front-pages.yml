@@ -42,7 +42,7 @@ jobs:
           allowed = {'ncca.ie','curriculumonline.ie','gov.ie','assets.gov.ie','oide.ie','teachingcouncil.ie',
                      'etbi.ie','ceist.ie','accs.ie','saintcaimins.ie','irishmathsoc.org','asti.ie',
                      'dataprotection.ie','jcsp.ie','gl-assessment.co.uk','stpatrickscomprehensive.ie',
-                     'ronandownes.github.io','tusla.ie','examinations.ie'}
+                     'ronandownes.github.io','tusla.ie','examinations.ie','ccpc.ie'}
           def permitted(url):
               u = urlsplit(url)
               host = (u.hostname or '').lower()
