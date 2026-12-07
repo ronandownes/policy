@@ -1,0 +1,128 @@
+name: Build original first-page thumbnails
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/front-pages.yml'
+permissions:
+  contents: write
+concurrency:
+  group: policy-front-pages
+  cancel-in-progress: false
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'pymupdf>=1.24,<2' 'Pillow>=10,<13' 'beautifulsoup4>=4.12,<5' 'requests>=2.31,<3'
+      - name: Render PDF page one, without invented covers
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib, re
+          from concurrent.futures import ThreadPoolExecutor
+          from urllib.parse import urljoin, urlsplit
+          import fitz, requests
+          from bs4 import BeautifulSoup
+          from PIL import Image
+
+          base = 'https://ronandownes.github.io/policy/'
+          out = pathlib.Path('documents/front-pages')
+          out.mkdir(parents=True, exist_ok=True)
+          manifest_path = out / 'manifest.json'
+          previous = json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
+          covers = previous.get('covers', {})
+          soup = BeautifulSoup(pathlib.Path('index.html').read_text(encoding='utf-8'), 'html.parser')
+          allowed = {'ncca.ie','curriculumonline.ie','gov.ie','assets.gov.ie','oide.ie','teachingcouncil.ie',
+                     'etbi.ie','ceist.ie','accs.ie','saintcaimins.ie','irishmathsoc.org','asti.ie',
+                     'dataprotection.ie','jcsp.ie','gl-assessment.co.uk','stpatrickscomprehensive.ie',
+                     'ronandownes.github.io','tusla.ie','examinations.ie'}
+          def permitted(url):
+              u = urlsplit(url)
+              host = (u.hostname or '').lower()
+              return u.scheme == 'https' and (not u.username) and any(host == d or host.endswith('.'+d) for d in allowed)
+          def fetch_pdf(url):
+              current = url
+              for _ in range(5):
+                  if not permitted(current):
+                      raise ValueError('Unapproved source or redirect')
+                  with requests.get(current, headers={'User-Agent':'WellConnected/1.0 (public document reference thumbnail)'}, stream=True, timeout=(10,25), allow_redirects=False) as r:
+                      if r.is_redirect:
+                          current = urljoin(current, r.headers['Location'])
+                          continue
+                      r.raise_for_status()
+                      buf = bytearray()
+                      for chunk in r.iter_content(65536):
+                          buf.extend(chunk)
+                          if len(buf) > 40 * 1024 * 1024:
+                              raise ValueError('File exceeds 40 MB')
+                      if not buf.startswith(b'%PDF-'):
+                          raise ValueError('Not a PDF')
+                      return bytes(buf)
+              raise ValueError('Too many redirects')
+
+          targets = {}
+          for card in soup.select('a.card'):
+              if card.select_one('.page-img') or card.get('data-format') != 'PDF':
+                  continue
+              if card.get('data-type') in ('Reference guide','Reference notes'):
+                  continue
+              source = urljoin(base, card.get('data-publisher') or card.get('href',''))
+              reading = urljoin(base, card.get('href',''))
+              if source in covers and pathlib.Path(covers[source].get('path','')).is_file():
+                  continue
+              if not permitted(reading):
+                  continue
+              title = card.select_one('strong').get_text(' ',strip=True)
+              targets.setdefault(source, (reading,title))
+          def render(item):
+              source,(reading,title) = item
+              filename = hashlib.sha256(source.encode()).hexdigest()[:20]+'.webp'
+              dest = out / filename
+              try:
+                  local = pathlib.Path(urlsplit(reading).path.removeprefix('/policy/'))
+                  if reading.startswith(base) and local.is_file():
+                      data = local.read_bytes()
+                  else:
+                      data = fetch_pdf(reading)
+                  with fitz.open(stream=data,filetype='pdf') as doc:
+                      if doc.page_count == 0:
+                          raise ValueError('Empty document')
+                      page = doc[0]
+                      scale = min(420/page.rect.width, 620/page.rect.height)
+                      pix = page.get_pixmap(matrix=fitz.Matrix(scale,scale),alpha=False)
+                      im = Image.frombytes('RGB',(pix.width,pix.height),pix.samples)
+                      im.save(dest, format='WEBP',quality=84,method=4)
+                  return source, {'path':dest.as_posix(),'source':source,'page':1,'kind':'pdf-page','title':title}, None
+              except Exception as exc:
+                  return source,None, f'{title}: {type(exc).__name__}: {exc}'
+          failures = []
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              for source,record,error in pool.map(render, targets.items()):
+                  if record:
+                      covers[source] = record
+                      print('Rendered:',record['title'])
+                  elif error:
+                      failures.append(error)
+                      print('Unavailable:',error)
+          manifest_path.write_text(json.dumps({'covers':covers,'unavailable':failures},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          print(f'Generated {len(covers)} stored first-page thumbnails; {len(failures)} unavailable this run.')
+          PY
+      - name: Commit only thumbnails and their source manifest
+        shell: bash
+        run: |
+          git add documents/front-pages
+          if git diff --cached --quiet; then
+            echo "No cover changes"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Store genuine page-one thumbnails for policy references"
+            git push origin HEAD:main
+          fi
