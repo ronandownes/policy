@@ -2,6 +2,12 @@
 
 A guide to Irish post-primary education from Well Connected. Follow a national policy into the classroom, look up what an individual school has published, or practise a short answer for a teaching interview.
 
+## Teaching reference documents
+
+[Open the document board](https://ronandownes.github.io/policy/) · [Local reference records](references.html) · [Full policy and practice guide](guide.html).
+
+The board prioritises St Caimin’s, Transition Year and curriculum redevelopment. Official sources remain linked; local notes are not official policy texts. See [the document archive manifest](documents/manifest.json) for Department PDF candidates approved for reuse subject to the publisher’s terms.
+
 ## Reference guides
 
 | Collection | What you will find |
@@ -35,8 +41,8 @@ Reviewed 6 December 2026. Links go to the publisher. Classroom and interview exa
 
 ## Reading and rehearsal
 
-The guides and questions open directly on GitHub. [Download the searchable edition](https://github.com/ronandownes/policy/raw/refs/heads/main/index.html) and open it in a browser to read the guides, search the practice questions and print. The [Well Connected homepage](https://ronandownes.github.io/) has the books, apps and curriculum notes.
+The guides and questions open directly on GitHub. [Download the searchable edition](https://github.com/ronandownes/policy/raw/refs/heads/main/guide.html) and open it in a browser to read the guides, search the practice questions and print. The [Well Connected homepage](https://ronandownes.github.io/) has the books, apps and curriculum notes.
 
 ## Updating the guide
 
-Edit a collection’s README or a question in [topics](topics/). Keep existing anchors for saved links. To add a collection, register it in [build.py](build.py). With Python 3 and Pandoc installed, run `python build.py` to rebuild this index and the printable HTML. Update the review date when you check the sources.
+Edit a collection’s README or a question in [topics](topics/). Keep existing anchors for saved links. To add a collection, register it in [build.py](build.py). With Python 3 and Pandoc installed, run `python build.py` to rebuild this GitHub README and the printable guide (guide.html). Update the review date when you check the sources.

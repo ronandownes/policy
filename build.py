@@ -150,9 +150,10 @@ def main():
     )])
     readme.extend([
         "## Reading and rehearsal",
-        "The guides and questions open directly on GitHub. [Download the searchable edition](https://github.com/ronandownes/policy/raw/refs/heads/main/index.html) and open it in a browser to read the guides, search the practice questions and print. The [Well Connected homepage](https://ronandownes.github.io/) has the books, apps and curriculum notes.",
+        "[Open the teaching reference document board](https://ronandownes.github.io/policy/). The board is maintained separately in index.html and references.html.",
+        "The guides and questions open directly on GitHub. [Download the searchable edition](https://github.com/ronandownes/policy/raw/refs/heads/main/guide.html) and open it in a browser to read the guides, search the practice questions and print. The [Well Connected homepage](https://ronandownes.github.io/) has the books, apps and curriculum notes.",
         "## Updating the guide",
-        "Edit a collection’s README or a question in [topics](topics/). Keep existing anchors for saved links. To add a collection, register it in [build.py](build.py). With Python 3 and Pandoc installed, run `python build.py` to rebuild this index and the printable HTML. Update the review date when you check the sources.",
+        "Edit a collection’s README or a question in [topics](topics/). Keep existing anchors for saved links. To add a collection, register it in [build.py](build.py). With Python 3 and Pandoc installed, run `python build.py` to rebuild this GitHub README and the printable guide (guide.html). Update the review date when you check the sources.",
     ])
     template = (ROOT / "layout.html").read_text(encoding="utf-8")
     for token, value in {"REVIEW_DATE": REVIEWED, "OPTIONS": "\n".join(options), "STARTS": "\n".join(starts),
@@ -162,7 +163,7 @@ def main():
         if placeholder not in template:
             raise ValueError(f"Missing template token: {token}")
         template = template.replace(placeholder, value)
-    (ROOT / "index.html").write_text(template, encoding="utf-8")
+    (ROOT / "guide.html").write_text(template, encoding="utf-8")
     (ROOT / "README.md").write_text("\n\n".join(readme) + "\n", encoding="utf-8")
 
 
