@@ -6,7 +6,7 @@ A guide to Irish post-primary education from Well Connected. Follow a national p
 
 [Open the document board](https://ronandownes.github.io/policy/) · [Local reference records](references.html) · [Full policy and practice guide](guide.html).
 
-The board prioritises St Caimin’s, Transition Year and curriculum redevelopment. Official sources remain linked; local notes are not official policy texts. See [the document archive manifest](documents/manifest.json) for Department PDF candidates approved for reuse subject to the publisher’s terms.
+The board begins with national originals, followed by St Caimin’s, Transition Year and curriculum redevelopment. National documents open from the site when their verified PDF files have been imported; otherwise the national shelf explicitly marks them as not archived and offers private copies. Local notes are not official policy texts. See [the document archive manifest](documents/manifest.json) for Department PDF candidates approved for reuse subject to the publisher’s terms.
 
 ## Reference guides
 

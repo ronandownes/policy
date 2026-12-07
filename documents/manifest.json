@@ -1,11 +1,80 @@
 [
   {
+    "id": "bi-cinealta",
+    "title": "Bí Cineálta — national procedures (2024)",
+    "url": "https://oide.ie/wp-content/uploads/2024/06/Bi-Cinealta-1.pdf",
+    "file": "documents/department/bi-cinealta.pdf",
+    "copyright": "Department of Education / Department of Education and Youth; reuse subject to Department public-sector information terms",
+    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/",
+    "topics": "behaviour safeguarding wellbeing",
+    "note": "references.html#bi-cinealta",
+    "summary": "Department of Education original, June 2024. National procedures for preventing and addressing bullying behaviour; Appendix A is the school policy template. Effective from 1 September 2025."
+  },
+  {
+    "id": "child-protection-2025",
+    "title": "Child Protection Procedures for Schools (2025)",
+    "url": "https://assets.gov.ie/static/documents/09fe3ad4/Child_Protection_Procedures_for_Schools_2025.pdf",
+    "file": "documents/department/child-protection-2025.pdf",
+    "copyright": "Department of Education / Department of Education and Youth; reuse subject to Department public-sector information terms",
+    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/",
+    "topics": "safeguarding governance",
+    "note": "references.html#child-protection-2025",
+    "summary": "National procedures. Schools must adopt these no later than their final board meeting before 31 December 2026; the 2023 procedures remain in effect until adoption."
+  },
+  {
+    "id": "child-protection-2023",
+    "title": "Child Protection Procedures (revised 2023) — transitional",
+    "url": "https://assets.gov.ie/static/documents/child-protection-procedures-for-primary-and-post-primary-schools-revised-2023.pdf",
+    "file": "documents/department/child-protection-2023.pdf",
+    "copyright": "Department of Education / Department of Education and Youth; reuse subject to Department public-sector information terms",
+    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/",
+    "topics": "safeguarding governance",
+    "note": "references.html#child-protection-2025",
+    "summary": "Previous procedures remain in effect at a school until it formally adopts the 2025 procedures. Keep for comparison during the transition."
+  },
+  {
+    "id": "sen-mainstream",
+    "title": "Supporting young people with SEN in mainstream post-primary classes",
+    "url": "https://oide.ie/wp-content/uploads/2025/09/Guidelines-for-Post_Primary-Schools-Supporting-Young-People-with-Special-Educational-Needs-in-Mainstream-Classes.pdf",
+    "file": "documents/department/sen-mainstream.pdf",
+    "copyright": "Department of Education / Department of Education and Youth; reuse subject to Department public-sector information terms",
+    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/",
+    "topics": "sen assessment",
+    "note": "references.html#set-sna",
+    "summary": "Department guidance for post-primary schools: inclusive mainstream teaching and special education support."
+  },
+  {
+    "id": "laos-2022",
+    "title": "Looking at Our School 2022 — post-primary quality framework",
+    "url": "https://oide.ie/wp-content/uploads/2023/10/Looking-at-Our-School-2022-A-Quality-Framework-for-Post-Primary-Schools.pdf",
+    "file": "documents/department/laos-2022.pdf",
+    "copyright": "Department of Education / Department of Education and Youth; reuse subject to Department public-sector information terms",
+    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/",
+    "topics": "cpd governance assessment",
+    "note": "references.html#laos-framework",
+    "summary": "Department quality framework for learning and teaching, leadership and management. Check the edition against the publisher."
+  },
+  {
+    "id": "wellbeing-framework-2019",
+    "title": "Wellbeing Policy Statement and Framework for Practice (revised 2019)",
+    "url": "https://oide.ie/wp-content/uploads/2024/11/Wellbeing-Policy-Statement-and-Framework-for-Practice-2019.pdf",
+    "file": "documents/department/wellbeing-framework-2019.pdf",
+    "copyright": "Department of Education / Department of Education and Youth; reuse subject to Department public-sector information terms",
+    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/",
+    "topics": "wellbeing safeguarding governance",
+    "note": "references.html#bi-cinealta",
+    "summary": "Department framework for a whole-school approach to wellbeing. Original 2018–2023 framework, revised October 2019; check subsequent updates when relying on it."
+  },
+  {
     "id": "support-files",
     "title": "Strengthening Support for Students: student support files",
     "url": "https://assets.gov.ie/static/documents/56226e31/20260513_Strengthenin_Student_Support_Files.pdf",
     "file": "documents/department/support-files.pdf",
     "copyright": "Department of Education and Youth; reuse subject to Department public-sector information terms",
-    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/"
+    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/",
+    "topics": "sen assessment",
+    "note": "references.html#support-files",
+    "summary": "National guidance on student support files, targets and review."
   },
   {
     "id": "critical-incidents",
@@ -13,7 +82,10 @@
     "url": "https://assets.gov.ie/221721/522ae12f-8223-4653-bdd4-c7ea4f0962a2.pdf",
     "file": "documents/department/critical-incidents.pdf",
     "copyright": "Department of Education and Youth; reuse subject to Department public-sector information terms",
-    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/"
+    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/",
+    "topics": "safeguarding wellbeing behaviour",
+    "note": "references.html",
+    "summary": "Department guidance on critical incidents and behaviours of concern."
   },
   {
     "id": "sse-circular",
@@ -21,7 +93,10 @@
     "url": "https://assets.gov.ie/static/documents/e013d269/Circular_School_Self_Evaluation_SSE_The_Next_Phase_0084_2026.pdf",
     "file": "documents/department/sse-circular.pdf",
     "copyright": "Department of Education and Youth; reuse subject to Department public-sector information terms",
-    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/"
+    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/",
+    "topics": "cpd governance assessment",
+    "note": "references.html#sse-circular",
+    "summary": "Department circular on the next phase of school self-evaluation."
   },
   {
     "id": "inspection",
@@ -29,7 +104,10 @@
     "url": "https://assets.gov.ie/static/documents/a165d50c/A_Guide_to_Inspection_in_Post-Primary_Schools.pdf",
     "file": "documents/department/inspection.pdf",
     "copyright": "Department of Education and Youth; reuse subject to Department public-sector information terms",
-    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/"
+    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/",
+    "topics": "cpd governance assessment",
+    "note": "references.html#inspection",
+    "summary": "Inspectorate guidance for post-primary schools."
   },
   {
     "id": "safeguarding-inspection",
@@ -37,7 +115,10 @@
     "url": "https://assets.gov.ie/static/documents/5dd722a9/A_Guide_to_Child_Protection_and_Safeguarding_Inspections.pdf",
     "file": "documents/department/safeguarding-inspection.pdf",
     "copyright": "Department of Education and Youth; reuse subject to Department public-sector information terms",
-    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/"
+    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/",
+    "topics": "safeguarding governance",
+    "note": "references.html#safeguarding-inspection",
+    "summary": "Department guide to safeguarding inspections."
   },
   {
     "id": "deis-plus",
@@ -45,6 +126,9 @@
     "url": "https://assets.gov.ie/static/documents/ecbc62ae/DEIS_Plus_Circular_Final_76_2026.pdf",
     "file": "documents/department/deis-plus.pdf",
     "copyright": "Department of Education and Youth; reuse subject to Department public-sector information terms",
-    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/"
+    "licence": "https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/",
+    "topics": "sen governance wellbeing",
+    "note": "references.html",
+    "summary": "Department circular on DEIS Plus."
   }
 ]

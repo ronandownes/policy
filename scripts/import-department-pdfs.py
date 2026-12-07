@@ -7,12 +7,12 @@ for item in manifest:
     dest=root/item['file']
     if dest.exists():
         print('EXISTS',item['file']); continue
-    if not item['url'].startswith('https://assets.gov.ie/'):
+    if not item['url'].startswith(('https://assets.gov.ie/','https://oide.ie/wp-content/uploads/')):
         print('SKIP unapproved domain',item['url']); continue
     try:
         req=urllib.request.Request(item['url'],headers={'User-Agent':'WellConnected-Education-Reference/1.0'})
         with urllib.request.urlopen(req,timeout=60) as response:
-            if not response.geturl().startswith('https://assets.gov.ie/'):
+            if not response.geturl().startswith(('https://assets.gov.ie/','https://oide.ie/wp-content/uploads/')):
                 raise ValueError('Unexpected redirect')
             data=response.read(50_000_001)
         if len(data)>50_000_000 or not data.startswith(b'%PDF-'):
