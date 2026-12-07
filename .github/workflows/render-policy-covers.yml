@@ -1,0 +1,48 @@
+name: Render actual PDF front covers
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/render-policy-covers.yml'
+permissions:
+  contents: write
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render first page of every archived PDF
+        shell: bash
+        run: |
+          set -euo pipefail
+          command -v pdftoppm >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
+          mkdir -p documents/department/covers
+          shopt -s nullglob
+          files=(documents/department/*.pdf)
+          test "${#files[@]}" -ge 12
+          for pdf in "${files[@]}"; do
+            name="$(basename "$pdf" .pdf)"
+            dest="documents/department/covers/$name"
+            pdftoppm -f 1 -l 1 -scale-to 640 -jpeg -jpegopt quality=90 -singlefile "$pdf" "$dest"
+            test -s "$dest.jpg"
+            file "$dest.jpg"
+          done
+          python3 - <<'PY'
+          from pathlib import Path
+          pdfs = list(Path("documents/department").glob("*.pdf"))
+          for pdf in pdfs:
+              img = pdf.parent / "covers" / (pdf.stem + ".jpg")
+              data = img.read_bytes()
+              assert len(data) > 1024 and data.startswith(b"\xff\xd8") and data.endswith(b"\xff\xd9"), img
+          print("Verified", len(pdfs), "first-page JPEGs")
+          PY
+      - name: Commit cover images only
+        shell: bash
+        run: |
+          git add -- documents/department/covers
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Render actual front pages of national policy PDFs"
+          git push origin HEAD:main
