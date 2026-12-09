@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Classroom resources | Well Connected</title>
+  <meta name="description" content="Second Year maths resources and guidance for teachers on sharing pupil work.">
+  <link rel="stylesheet" href="board.css"><script defer src="board.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to resources</a>
+  <header class="masthead"><div class="shell mast-inner"><a class="brand" href="/">Well Connected</a><nav aria-label="Site"><a href="../">Policy library</a><a href="/">Home</a></nav></div></header>
+  <main class="shell" id="content">
+    <div class="heading"><h1>Classroom resources</h1><button id="arrange" class="primary" type="button" aria-pressed="false" hidden>Arrange cards</button></div>
+    <div class="arrange-tools" id="options" hidden><p>Drag a card or use its move buttons. Changes are saved in this browser.</p><div class="actions"><button type="button" id="share">Copy layout link</button><button type="button" id="publish">Publish order…</button><button type="button" id="reset">Use site order</button></div></div>
+    <div class="board">
+      <section id="teaching-resources" aria-labelledby="teaching-title"><h2 id="teaching-title">Teaching Resources</h2><ul class="cards" data-column="teaching-resources" aria-labelledby="teaching-title">
+        <li class="card" data-id="practice-questions"><div class="resource"><img class="cover" src="practice-cover.webp" width="124" height="176" alt=""><div><p class="kind">Second Year Maths · 9 pages</p><h3>Christmas practice questions</h3><p>Use your question numbers from the Christmas paper. Leave space to show your working.</p><a class="resource-link" href="second-year-maths-practice-questions.pdf">Open practice questions</a></div></div></li>
+        <li class="card" data-id="second-year-solutions"><div class="resource"><img class="cover" src="solutions-cover.webp" width="124" height="176" alt=""><div><p class="kind">Second Year Maths · 20 pages</p><h3>Detailed solutions to the Christmas paper</h3><p>Each original question worked step by step, with the available marks shown in green.</p><p class="availability" data-release="solutions">Available after the retest on Thursday 10 December.</p></div></div></li>
+      </ul></section>
+      <section id="teacher-resources" aria-labelledby="teacher-title"><h2 id="teacher-title">Teacher Resources <span>· Policy</span></h2><ul class="cards" data-column="teacher-resources" aria-labelledby="teacher-title">
+        <li class="card policy-card" data-id="sharing-pupil-work"><div class="resource"><div><p class="kind">Classroom practice</p><h3>Sharing pupil work</h3><p>What to put on a named retest, in a class assignment and on a public resource board.</p><a class="resource-link" href="sharing-pupil-work.html">Read the guide</a></div></div></li>
+        <li class="card policy-card" data-id="schools-toolkit"><div class="resource"><div><p class="kind">Data Protection Commission</p><h3>Data Protection Toolkit for Schools</h3><p>Irish guidance for schools handling pupil information, with classroom examples and answers to common questions.</p><a class="resource-link" href="https://www.dataprotection.ie/en/dpc-guidance/data-protection-toolkit-schools">Open the toolkit</a></div></div></li>
+      </ul></section>
+    </div>
+    <span class="sr-only" role="status" id="status" aria-live="polite"></span>
+    <dialog id="layout-dialog" aria-labelledby="dialog-title"><form method="dialog"><h2 id="dialog-title"></h2><p id="dialog-help"></p><textarea id="layout-value" readonly aria-label="Layout to copy" spellcheck="false" rows="6"></textarea><div class="actions"><button type="button" id="copy-value">Copy</button><a id="edit-layout" class="button" href="https://github.com/ronandownes/policy/edit/main/classroom-resources/layout.json" target="_blank" rel="noopener" hidden>Open GitHub editor</a><button value="close">Close</button></div><p class="status-message" id="copy-feedback" role="status"></p></form></dialog>
+  </main>
+</body></html>
