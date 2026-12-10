@@ -67,7 +67,6 @@
 **Sources**
 
 - [Department · personal phones in post-primary schools](https://www.gov.ie/en/department-of-education/circulars/restricting-the-use-of-and-access-to-personal-mobile-phones-by-students-during-the-school-day/)
-- [St Caimin’s · ratified school policies](https://www.saintcaimins.ie/policies)
 
 <a name="wellbeing"></a>
 

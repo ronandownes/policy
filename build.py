@@ -10,13 +10,12 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
 REVIEWED = "6 December 2026"
-SECTIONS = ("curriculum", "assessment", "relationships", "inclusion", "professional", "school")
+SECTIONS = ("curriculum", "assessment", "relationships", "inclusion", "professional")
 FIELDS = ("Cue", "Source type", "What it says", "In practice", "What to check", "Interview question", "Spoken answer")
 GUIDES = (
     ("junior-cycle", "Junior Cycle", "Framework, all subjects and short courses, Maths outcomes, CBAs, reporting, inclusion and past papers."),
     ("laos", "Looking at Our School (LAOS)", "Eight domains, 32 standards, examples of classroom evidence and the current arrangements for school self-evaluation."),
     ("national-policy", "National policy and curriculum", "Transition Year, Senior Cycle, DEIS, inclusion, behaviour, safeguarding, data protection, coding and professional practice."),
-    ("schools/st-caimins", "St Caimin’s Community School, Shannon", "The school’s ratified policy register, improvement plan, educational supports and TY programme."),
 )
 SHORTLIST = (
     ("transition-year", "Transition Year"),
@@ -24,7 +23,6 @@ SHORTLIST = (
     ("behaviour", "Code of Behaviour"),
     ("deis", "DEIS"),
     ("safeguarding", "Child protection"),
-    ("st-caimins-behaviour", "St Caimin’s"),
 )
 
 

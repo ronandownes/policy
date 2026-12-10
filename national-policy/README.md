@@ -42,4 +42,4 @@ Java is a programming language a teacher might choose for an activity. Junior Cy
 | [Junior Cycle Coding](https://www.curriculumonline.ie/junior-cycle/short-courses/coding/) · [Digital Media Literacy](https://www.curriculumonline.ie/junior-cycle/short-courses/digital-media-literacy/) | Generate a sequence, predict a value and test the rule. Then publish a chart with a caption explaining its source and limits. [Computing question](../topics/assessment.md#computing) |
 | [Java learning materials](https://dev.java/learn/) · [LC Computer Science assessment](https://www.curriculumonline.ie/senior-cycle/senior-cycle-subjects/computer-science/assessment/) | Choose a language that suits the teaching goal. For certification, check the assessment requirements for that subject and cohort. |
 
-[Policy index](../README.md) · [Junior Cycle](../junior-cycle/README.md) · [Looking at Our School](../laos/README.md) · [St Caimin’s school policies](../schools/st-caimins/README.md)
+[Policy index](../README.md) · [Junior Cycle](../junior-cycle/README.md) · [Looking at Our School](../laos/README.md)
