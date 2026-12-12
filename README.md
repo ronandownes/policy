@@ -10,6 +10,8 @@ A guide to Irish post-primary education from Well Connected. Follow a national p
 | [Looking at Our School (LAOS)](laos/README.md) | Eight domains, 32 standards, examples of classroom evidence and the current arrangements for school self-evaluation. |
 | [National policy and curriculum](national-policy/README.md) | Transition Year, Senior Cycle, DEIS, inclusion, behaviour, safeguarding, data protection, coding and professional practice. |
 
+[Open the blank Bí Cineálta recording form](bi-cinealta-recording-form.html) · unofficial print-friendly reference aligned with Department Section 6.5; school arrangements must follow the locally adopted policy.
+
 Reviewed 6 December 2026. Links go to the publisher. Classroom and interview examples illustrate how a teacher could use the material.
 
 ## Start with an interview question
