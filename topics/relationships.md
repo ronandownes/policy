@@ -27,6 +27,8 @@
 
 ## Bí Cineálta and bullying
 
+[Blank recording form](../bi-cinealta-recording-form.html) · unofficial, print-friendly reference. The Department specifies the information schools record; each school follows its own adopted form and secure filing arrangements.
+
 **Cue** Follow-up
 
 **Source type** National procedures and school policy
