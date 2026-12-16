@@ -21,7 +21,7 @@
 **Sources**
 
 - [NCCA · Maths assessment and reporting](https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/assessment-and-reporting/)
-- [NCCA · Maths CBA guidelines (read with current circular)](https://curriculumonline.ie/getmedia/f5af815d-5916-4dc9-bfda-4f3d73bc4787/16474-NCCA-Specification-for-Junior-Cycle-Maths_v22.pdf)
+- [NCCA · Maths CBA guidelines (read with current circular)](https://www.curriculumonline.ie/getmedia/f5af815d-5916-4dc9-bfda-4f3d73bc4787/Assessment_Guidelines_Mathematics.pdf)
 - [Department · Circular 0062/2026](https://www.gov.ie/en/department-of-education/circulars/arrangements-for-the-implementation-of-the-framework-for-junior-cycle-with-particular-reference-to-the-school-year-20262027/)
 - [Circular 0062/2026 · full text, school-hosted copy](https://www.stpatrickscomprehensive.ie/uploads/2/3/2/0/23206024/jc_circular_2026_20-05-26_eng_clean.pdf)
 - [NCCA · current CBA arrangements](https://ncca.ie/en/junior-cycle/assessment-and-reporting/revised-arrangements-for-the-completion-of-classroom-based-assessments/)
